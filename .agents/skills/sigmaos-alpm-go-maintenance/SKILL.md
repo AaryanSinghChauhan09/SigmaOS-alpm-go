@@ -1,6 +1,6 @@
 ---
 name: sigmaos-alpm-go-maintenance
-description: Maintain SigmaOS-alpm-go (system): SigmaOS PKGBUILD model: validated metadata, source+checksum pairs, deterministic render.
+description: "Maintain SigmaOS-alpm-go (system): SigmaOS PKGBUILD model: validated metadata, source+checksum pairs, deterministic render."
 ---
 
 # SigmaOS-alpm-go Maintenance & Parity Skill
