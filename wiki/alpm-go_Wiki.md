@@ -4,7 +4,7 @@ SigmaOS PKGBUILD model: validated metadata, source+checksum pairs, deterministic
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-alpm-go`
 - **Maturity:** Implemented
 - **Language:** rust
 
