@@ -7,7 +7,7 @@ description = "SigmaOS PKGBUILD model: validated metadata, source+checksum pairs
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-alpm-go"]
 depends_on = []
 
 [maturity]
