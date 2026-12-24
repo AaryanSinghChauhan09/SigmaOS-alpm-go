@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS PKGBUILD model: validated metadata, source+checksum pairs, deterministic render.
+- **Description:** PKGBUILD model: validated metadata, source+checksum pairs, deterministic render.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-alpm-go` · Version `0.1.0` · Kind `compiler_toolchain` · Category `Compilers`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
